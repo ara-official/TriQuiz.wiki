@@ -85,11 +85,21 @@ $ git push --tags
 - main branch 의 tag version 이 올라감. (ex. 1.0.0 -> 1.0.1)
 
 ## 자주 사용하는 git cmd 모음
-```
-(변경점 확인)
+변경점 확인
+```shell
 $ git diff
-(로컬 branch 삭제)
+```
+로컬 branch 삭제
+```shell
 $ git branch -d [branch 명]
-(원격지 branch 삭제)
+```
+원격지 branch 삭제
+```shell
 $ git push origin --delete release/0.2.0
+```
+commit log 삭제
+```shell
+$ git rebase -i [수정범위]
+(drop 으로 수정)
+$ git push --force
 ```
